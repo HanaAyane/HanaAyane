@@ -1,0 +1,33 @@
+name: Update the desk journal
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - journal.json
+      - scripts/journal.cjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hana-desk-journal
+  cancel-in-progress: false
+
+jobs:
+  write-note:
+    if: github.repository == 'HanaAyane/HanaAyane' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Typeset both journal colors
+        run: node scripts/journal.cjs
+      - name: Publish the journal if it changed
+        run: |
+          git add -- assets/readme/light/journal.svg assets/readme/dark/journal.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh the desk journal'
+          git pull --rebase origin main
+          git push origin HEAD:main

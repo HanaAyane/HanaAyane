@@ -1,68 +1,92 @@
-<pre align="center">&nbsp;_&nbsp;&nbsp;&nbsp;_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-|&nbsp;|&nbsp;|&nbsp;|&nbsp;&nbsp;&nbsp;__&nbsp;_&nbsp;&nbsp;&nbsp;_&nbsp;__&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__&nbsp;_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/&nbsp;\&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_&nbsp;&nbsp;&nbsp;_&nbsp;&nbsp;&nbsp;&nbsp;__&nbsp;_&nbsp;&nbsp;&nbsp;_&nbsp;__&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;___&nbsp;
-|&nbsp;|_|&nbsp;|&nbsp;&nbsp;/&nbsp;_`&nbsp;|&nbsp;|&nbsp;&#x27;_&nbsp;\&nbsp;&nbsp;&nbsp;/&nbsp;_`&nbsp;|&nbsp;&nbsp;&nbsp;/&nbsp;_&nbsp;\&nbsp;&nbsp;&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;&nbsp;/&nbsp;_`&nbsp;|&nbsp;|&nbsp;&#x27;_&nbsp;\&nbsp;&nbsp;&nbsp;/&nbsp;_&nbsp;\
-|&nbsp;&nbsp;_&nbsp;&nbsp;|&nbsp;|&nbsp;(_|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;(_|&nbsp;|&nbsp;&nbsp;/&nbsp;___&nbsp;\&nbsp;&nbsp;|&nbsp;|_|&nbsp;|&nbsp;|&nbsp;(_|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;|&nbsp;&nbsp;__/
-|_|&nbsp;|_|&nbsp;&nbsp;\__,_|&nbsp;|_|&nbsp;|_|&nbsp;&nbsp;\__,_|&nbsp;/_/&nbsp;&nbsp;&nbsp;\_\&nbsp;&nbsp;\__,&nbsp;|&nbsp;&nbsp;\__,_|&nbsp;|_|&nbsp;|_|&nbsp;&nbsp;\___|
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|___/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</pre>
-
-<div align="center">
-
-### 你好，我是 HanaAyane
-
-<sub>Hi, I'm HanaAyane.</sub>
-
-**把想法写成工具，把可爱带到桌面。**<br>
-<sub>Turning ideas into tools, and bringing a little cuteness to the desktop.</sub>
-
-  AI 与大模型工具 · 开源创作<br>
-<sub>AI & LLM Tools · Open Source</sub>
-
-<a href="https://github.com/HanaAyane?tab=repositories">我的项目</a> · <a href="#support">支持我的创作</a><br>
-<sub><a href="https://github.com/HanaAyane?tab=repositories">My projects</a> · <a href="#support">Support my work</a></sub>
-
-</div>
-
----
-
-### 关于我<br><sub>About me</sub>
-
-计算机专业学生，正在探索 AI 应用、LLM 工具与开源开发。<br>
-<sub>I'm a computer science student exploring AI applications, LLM tools, and open-source development.</sub>
-
-喜欢动手改善日常使用的小细节，也喜欢做有趣的桌面小伙伴。在这里分享自己的项目和探索。<br>
-<sub>I enjoy improving the little things in everyday tools and creating playful desktop companions. This is where I share what I'm building and learning.</sub>
-
-联系我 / Contact: [HanaAyane@outlook.com](mailto:HanaAyane@outlook.com) · [hanaayane.com](https://hanaayane.com)
-
-### 最近在做<br><sub>What I'm building</sub>
-
-| 项目<br><sub>Project</sub> | 简介<br><sub>Overview</sub> |
-| :--- | :--- |
-| [**小蕾米 · Codex 桌宠**](https://github.com/HanaAyane/remielle-codex-pet)<br><sub>Remielle · Codex Pet</sub> | 一只抱着画板的小天使，给 Codex 带来可爱的桌面陪伴。<br><sub>A little angel with a drawing board, bringing a friendly companion to your Codex desktop.</sub> |
-| [**dsh-reasoning-effort**](https://github.com/HanaAyane/dsh-reasoning-effort) | 为 DeepSeek Harness 提供模型与推理强度滑块，配有奔跑的“大肥鱼”。<br><sub>A model and reasoning-effort slider for DeepSeek Harness, featuring the animated “Da Fei Yu” runner.</sub> |
-| [**妄想天使桌宠**](https://github.com/HanaAyane/ZZZ-Idol-Desktop-Pet)<br><sub>ZZZ Idol Desktop Pet</sub> | 支持 macOS / Windows 的桌面小伙伴，带有番茄钟，让陪伴与专注一起留在桌面。<br><sub>A desktop companion for macOS and Windows, with a Pomodoro timer to keep you company while you focus.</sub> |
-| [**Whisper工作台**](https://github.com/HanaAyane/whisper-workbench)<br><sub>Whisper Workbench</sub> | 本地优先的日语音频工作台：本地转录、按需日中翻译、术语复核与字幕导出，提供 Windows安装。<br><sub>A local-first Japanese audio workbench with on-device transcription, optional translation, glossary review, and subtitle export for Windows and macOS.</sub> |
-| [**英语词义分类 RAG 知识库**](https://github.com/HanaAyane/english-vocab-rag)<br><sub>English Vocabulary RAG</sub> | 在本机查单词和短语、用中文反查英文词，对照近义词的释义与例句。可选接入 DeepSeek 生成带出处的回答。<br><sub>A local English vocabulary tool with word and phrase lookup, Chinese-to-English search, synonym comparison, and optional answers with source citations via DeepSeek.</sub> |
-| [**开源值守**](https://github.com/HanaAyane/oss-watch)<br><sub>oss-watch</sub> | 本地事件驱动的仓库值守 Agent：轮询或手动投递唤醒来一轮 headless Pi，只读检索白名单仓库并起草建议、评论与补丁草稿，等你拍板。<br><sub>A local, event-driven agent loop that wakes a headless Pi run to read allowlisted repositories, draft suggestions and patches, and wait for your approval.</sub> |
-| [**健身动作指导**](https://github.com/HanaAyane/FitGuide)<br><sub>FitGuide</sub> | iPhone 离线健身动作库，提供中英双语动作说明、逐组训练记录、休息计时和训练历史。<br><sub>An offline iPhone exercise library with bilingual instructions, set-by-set logging, rest timers, and workout history.</sub> |
-
-欢迎体验，也欢迎在对应项目的 Issues 分享建议和反馈。<br>
-<sub>Give them a try, and share your ideas or feedback in each project's Issues.</sub>
-
-<a id="support"></a>
-
-### 请我喝杯咖啡 ☕<br><sub>Buy me a coffee</sub>
-
-如果我的工具对你有帮助，欢迎支持我的个人创作与维护。每一份支持都很感谢，Star 和反馈也同样珍贵。<br>
-<sub>If you find my tools useful, you can support my work and ongoing maintenance. Every bit of support means a lot—stars and feedback are just as welcome.</sub>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/rainy-night.webp">
+  <img src="./assets/readme/lofi-rain.webp" width="100%" alt="花寄绫音 HanaAyane · 雨夜在窗边写字的绫音与熟睡的小猫">
+</picture>
 
 <p align="center">
-  <a href="./assets/sponsor/support.png"><img src="./assets/sponsor/support.png" width="320" alt="赞助入口 / Support QR code"></a>
+  <a href="https://hanaayane.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/links/website.svg"><img width="18" align="absmiddle" src="./assets/readme/light/links/website.svg" alt=""></picture> 个人网站</a> &nbsp;
+  <a href="https://github.com/HanaAyane?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/links/github.svg"><img width="18" align="absmiddle" src="./assets/readme/light/links/github.svg" alt=""></picture> 仓库</a> &nbsp;
+  <a href="https://x.com/HanaAyane_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/links/x.svg"><img width="18" align="absmiddle" src="./assets/readme/light/links/x.svg" alt=""></picture> X</a> &nbsp;
+  <a href="mailto:HanaAyane@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/links/mail.svg"><img width="18" align="absmiddle" src="./assets/readme/light/links/mail.svg" alt=""></picture> 邮箱</a>
 </p>
 
-感谢你的支持 ♡<br>
-<sub>Thank you for your support.</sub>
+**你好，我是绫音。** 我做 AI 应用和桌面工具，喜欢把重复的工作交给代码，把最后的决定留给使用它的人。
 
----
+<p align="center">
+  <a href="https://raw.githubusercontent.com/HanaAyane/HanaAyane/main/assets/audio/rain-on-glass.mp3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/turntable-motion.svg"><img width="48%" src="./assets/readme/light/turntable-motion.svg" alt="听听 Rain on Glass · 32 秒的 Lo-fi 雨夜音乐"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/journal.svg"><img width="48%" src="./assets/readme/light/journal.svg" alt="最近在做"></picture>
+</p>
 
-<p align="center">谢谢你来看看，愿你在这里发现一点有用的东西。<br><sub>Thanks for stopping by. I hope you find something useful here.</sub></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/sakura-divider-motion.svg"><img width="100%" src="./assets/readme/light/sakura-divider-motion.svg" alt=""></picture>
+
+### <img src="./assets/readme/sections/work.svg" width="29" align="absmiddle" alt=""> 作品 &nbsp; <sub>Selected work</sub>
+
+| 项目 | 简介 |
+| :--- | :--- |
+| [**小蕾米**](https://github.com/HanaAyane/remielle-codex-pet) | 陪着 Codex 工作，在画板上涂涂画画的小天使。 |
+| [**推理强度滑块**](https://github.com/HanaAyane/dsh-reasoning-effort) | 拖动滑块，调整 DeepSeek Harness 的推理强度。 |
+| [**开源值守**](https://github.com/HanaAyane/oss-watch) | 让 Agent 读仓库、拟回复和补丁，由你决定是否采用。 |
+| [**Whisper 工作台**](https://github.com/HanaAyane/whisper-workbench) | 在本地转录日语音频，校对并导出双语字幕。 |
+| [**妄想天使桌宠**](https://github.com/HanaAyane/ZZZ-Idol-Desktop-Pet) | 带番茄钟的桌面小伙伴，支持 macOS 和 Windows。 |
+| [**英语词汇 RAG**](https://github.com/HanaAyane/english-vocab-rag) | 用中文反查英文词，再对照近义词的释义和例句。 |
+| [**零样本汉字识别**](https://github.com/HanaAyane/zero-shot-chinese-recognition) | 根据汉字结构和印刷字形，识别训练时没见过的手写汉字。 |
+| [**FitGuide**](https://github.com/HanaAyane/FitGuide) | 在 iPhone 上离线查动作、记组数、回顾训练。 |
+
+### <img src="./assets/readme/sections/sprout.svg" width="29" align="absmiddle" alt=""> 个人提交花历 &nbsp; <sub>Commit garden</sub>
+
+[![近 26 周我在名下全部公开仓库的个人提交记录](./assets/readme/garden.svg)](./assets/readme/garden.svg)
+
+<sub>按 UTC 日期汇总我名下全部公开仓库默认分支上的个人提交，同一条提交只计一次。</sub>
+
+### <img src="./assets/readme/sections/source.svg" width="29" align="absmiddle" alt=""> 开源贡献 &nbsp; <sub>Open source</sub>
+
+我为 [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) 提交的四项修复都已合并。
+
+<p>
+  <a href="https://github.com/vllm-project/semantic-router/pull/7334"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/pr/merged-7334.svg"><img width="98" align="absmiddle" src="./assets/readme/light/pr/merged-7334.svg" alt="已合并 #7334"></picture> &nbsp;启动失败时保留待激活配置</a> &emsp;
+  <a href="https://github.com/vllm-project/semantic-router/pull/7821"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/pr/merged-7821.svg"><img width="98" align="absmiddle" src="./assets/readme/light/pr/merged-7821.svg" alt="已合并 #7821"></picture> &nbsp;让会话列表按模型筛选</a><br>
+  <a href="https://github.com/vllm-project/semantic-router/pull/8027"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/pr/merged-8027.svg"><img width="98" align="absmiddle" src="./assets/readme/light/pr/merged-8027.svg" alt="已合并 #8027"></picture> &nbsp;修复 RISC-V 的 GLIDE 构建</a> &emsp;
+  <a href="https://github.com/vllm-project/semantic-router/pull/7816"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/pr/merged-7816.svg"><img width="98" align="absmiddle" src="./assets/readme/light/pr/merged-7816.svg" alt="已合并 #7816"></picture> &nbsp;修复 Helm 滚动更新</a>
+</p>
+
+### <img src="./assets/readme/sections/tools.svg" width="29" align="absmiddle" alt=""> 常用工具 &nbsp; <sub>Toolbox</sub>
+
+<p>
+  <strong>AI 与后端</strong> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/Python.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/Python.svg" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/FastAPI.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/FastAPI.svg" alt="FastAPI"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/PyTorch.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/PyTorch.svg" alt="PyTorch"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/MCP.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/MCP.svg" alt="MCP"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/SQLite.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/SQLite.svg" alt="SQLite"></picture>
+</p>
+
+<p>
+  <strong>桌面与移动端</strong> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/Rust.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/Rust.svg" alt="Rust"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/Tauri.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/Tauri.svg" alt="Tauri"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/Electron.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/Electron.svg" alt="Electron"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/Swift.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/Swift.svg" alt="Swift"></picture>
+</p>
+
+<p>
+  <strong>Web 开发</strong> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/TypeScript.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/TypeScript.svg" alt="TypeScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/toolbox/React.svg"><img height="33" align="absmiddle" src="./assets/readme/light/toolbox/React.svg" alt="React"></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/sakura-divider-still.svg"><img width="100%" src="./assets/readme/light/sakura-divider-still.svg" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/goodnight-motion.svg"><img width="22%" align="right" src="./assets/readme/light/goodnight-motion.svg" alt="趴在书上的小猫与一杯热咖啡"></picture>
+
+### <img src="./assets/readme/sections/mail.svg" width="29" align="absmiddle" alt=""> 一起做点什么吧
+
+[HanaAyane@outlook.com](mailto:HanaAyane@outlook.com)　·　[hanaayane.com](https://hanaayane.com)
+
+<details>
+<summary>请我喝杯咖啡</summary>
+
+谢谢你支持我的创作。给喜欢的仓库点星，或在 Issues 里留下建议，也都很珍贵。
+
+<a href="./assets/sponsor/support.png"><img src="./assets/sponsor/support.png" width="190" alt="赞助入口"></a>
+
+</details>
