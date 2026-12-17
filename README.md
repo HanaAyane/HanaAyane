@@ -13,7 +13,7 @@
 **你好，我是绫音。** 我做 AI 应用和桌面工具，喜欢把重复的工作交给代码，把最后的决定留给使用它的人。
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/HanaAyane/HanaAyane/main/assets/audio/rain-on-glass.mp3"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/turntable-motion.svg"><img width="48%" src="./assets/readme/light/turntable-motion.svg" alt="听听 Rain on Glass · 32 秒的 Lo-fi 雨夜音乐"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/turntable-motion.svg"><img width="48%" src="./assets/readme/light/turntable-motion.svg" alt="Rain on Glass · 旋转的黑胶唱片与跳动的音波"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/dark/journal.svg"><img width="48%" src="./assets/readme/light/journal.svg" alt="最近在做"></picture>
 </p>
 
