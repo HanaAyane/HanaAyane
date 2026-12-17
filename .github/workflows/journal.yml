@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Typeset both journal colors
         run: node scripts/journal.cjs
       - name: Publish the journal if it changed

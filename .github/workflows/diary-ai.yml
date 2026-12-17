@@ -1,0 +1,97 @@
+name: Summarize public work for the desk
+on:
+  schedule:
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+    inputs:
+      expected_note:
+        description: 'Optional current journal blob SHA, supplied by Raycast to replace a pinned note'
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths: ['scripts/diary.py', 'scripts/test_diary.py', '.github/workflows/diary-ai.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hana-desk-summary
+  cancel-in-progress: false
+
+jobs:
+  summarize:
+    if: github.repository == 'HanaAyane/HanaAyane' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      base: ${{ steps.recent.outputs.base }}
+      activity: ${{ steps.recent.outputs.activity }}
+      first: ${{ steps.draft.outputs.first }}
+      second: ${{ steps.draft.outputs.second }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test filters and manual override
+        run: python3 scripts/test_diary.py
+      - name: Select public commits
+        id: recent
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_NOTE: ${{ inputs.expected_note }}
+        run: python3 scripts/diary.py collect
+      - uses: actions/cache@v4
+        if: steps.recent.outputs.base != ''
+        id: weights
+        with:
+          path: ${{ runner.temp }}/note.gguf
+          key: hana-qwen25-15b-6a1a2eb6d15622bf
+      - name: Load the pinned model and CPU runtime
+        if: steps.recent.outputs.base != ''
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          if [[ ! -f note.gguf ]]; then
+            curl -fsSL --retry 3 --max-time 300 -o note.gguf 'https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/dd26da440ef0330c47919d1ecae0966d24022222/qwen2.5-1.5b-instruct-q4_k_m.gguf'
+          fi
+          echo '6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  note.gguf' | sha256sum -c -
+          curl -fsSL --retry 3 --max-time 120 -o runtime.tar.gz 'https://github.com/ggml-org/llama.cpp/releases/download/b13417/llama-b13417-bin-ubuntu-x64.tar.gz'
+          echo '6d70475c163e68d613b29321ae50eb3879a4b7ba41cf7a375bcbacfdf6647e7f  runtime.tar.gz' | sha256sum -c -
+          mkdir runtime
+          tar xzf runtime.tar.gz -C runtime
+          bin=$(find "$RUNNER_TEMP/runtime" -type f -name llama-server -print -quit)
+          test -x "$bin"
+          echo "LLAMA=$bin" >> "$GITHUB_ENV"
+          echo "LD_LIBRARY_PATH=$(dirname "$bin")" >> "$GITHUB_ENV"
+      - name: Write a two-line Chinese summary
+        if: steps.recent.outputs.base != ''
+        id: draft
+        run: python3 scripts/diary.py infer
+
+  publish:
+    needs: summarize
+    if: github.event_name != 'push' && needs.summarize.outputs.first != ''
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Recheck manual edits and render both colors
+        env:
+          BASE_NOTE: ${{ needs.summarize.outputs.base }}
+          ACTIVITY: ${{ needs.summarize.outputs.activity }}
+          FIRST: ${{ needs.summarize.outputs.first }}
+          SECOND: ${{ needs.summarize.outputs.second }}
+        run: |
+          python3 scripts/diary.py publish
+          git diff --quiet -- journal.json && exit 0
+          node scripts/journal.cjs
+          git add -- journal.json assets/readme/light/journal.svg assets/readme/dark/journal.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'journal: refresh the desk from recent public work'
+          git push origin HEAD:main
